@@ -1,3 +1,3 @@
 | Código| Descripción | Usuario | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ01 | La aplicación crea una Cita médica con los datos del Paciente nombre, identificación y la fecha de nacimiento, los datos específicos de la Cita         son la fecha de esta y el tipo de Cita. Los tipos de cita son Odontología, Medicina General y Medicina Pediátrica. La cita es pediátrica se asigna si el paciente tiene 15 o menos años.| El usuario | El desarrollador |
+| RQ01 | La aplicación genera la nota final con 4 notas y los datos del estudiante, los datos del estudiante son el código y el nombre. Cada nota tiene un porcentaje siendo la primera:25%, la segunda:35%,la tercera:15% y la cuarta 25%.  |
