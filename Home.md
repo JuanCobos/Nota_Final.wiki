@@ -1,7 +1,6 @@
-### Proyecto Los médicos
-Esta aplicación se construye con los estudiantes de Programación Orientada Objeto del semestre 2022-2 
+### Proyecto Nota Final
 
-La aplicación es versión Stand-alone que gestiona citas médicas. 
+La aplicación es versión Stand-alone que calcula la nota final de un estudiante. 
 
 | Requerimientos | Versión |
 |------|-----|
