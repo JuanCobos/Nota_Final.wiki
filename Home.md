@@ -7,5 +7,5 @@ La aplicación es versión Stand-alone que calcula la nota final de un estudiant
 | Requerimientos | Versión |
 |------|-----|
 | JDK |1.8 o superior|
-| Base de datos |SqLite|
+
 
