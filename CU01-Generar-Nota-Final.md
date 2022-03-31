@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Cobos - 29/03/2022 |
 | Nombre | Generar Nota Final |
-| Descripción | Generar una nota final con 4 notas  y los datos del estudiante (código y nombre). |
+| Descripción | Generar una nota final con 4 notas (primera: 25%, la segunda: 35%,la tercera: 15% y la cuarta: 25%)  y los datos del estudiante (código y nombre). |
 | Datos entrada| Código del estudiante, nombre del estudiante y las 4 notas. |
 | Datos salida| Nota final![](assets/Nota_Final.png) |
 | Actor | usuario |
