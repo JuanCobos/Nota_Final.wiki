@@ -1,8 +1,8 @@
 ### Proyecto Nota Final
 
-Aplicacion para calcular la nota final de un estudiante , ingresando el nombre, el codigo del estudiante y sus cuatro notas.
+Aplicación para calcular la nota final de un estudiante. Ingresando el nombre, el código del estudiante y sus cuatro notas.
 
-La aplicación es versión Stand-alone que calcula la nota final de un estudiante. 
+La aplicación es versión Stand-alone.
 
 | Requerimientos | Versión |
 |------|-----|
