@@ -3,7 +3,6 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | Cobos - 29/03/2022 |
 | Nombre | Generar Nota Final |
 | Descripción | Generar una nota final con 4 notas (primera: 25%, la segunda: 35%,la tercera: 15% y la cuarta: 25%)  y los datos del estudiante (código y nombre). |
 | Datos entrada| Código del estudiante, nombre del estudiante y las 4 notas. |
@@ -13,6 +12,7 @@
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup| ![Nota_Final](https://user-images.githubusercontent.com/99378761/160440357-ede4024c-191f-4c0a-bcd6-8018c291cdf6.png)
+| Autor | Cobos - 29/03/2022 |
 
 ## Flujo
 | Actor | Sistema|
