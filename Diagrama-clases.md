@@ -1,1 +1,1 @@
-![dIAGRAMA vpd](https://user-images.githubusercontent.com/99378761/160958930-ba77da65-bc24-4c95-b9f2-6956fbfa955a.png)
+![Diagrama de clases](https://user-images.githubusercontent.com/99378761/161798644-01df3fc8-b752-4f51-9866-b07d166b82d0.png)
